@@ -1,0 +1,21 @@
+Messages: 5574  spam: 747 (13.4%)  legitimate: 4827
+Train: 4459  Test: 1115
+
+Naive Bayes (tutor's pipeline)
+  accuracy  0.985
+  precision 0.978  (of messages flagged as spam, share that were spam)
+  recall    0.906  (of real spam, share that was caught)
+  confusion matrix: legitimate kept 963, legitimate flagged 3, spam missed 14, spam caught 135
+
+Logistic regression (TF-IDF)
+  accuracy  0.975
+  precision 1.000  (of messages flagged as spam, share that were spam)
+  recall    0.812  (of real spam, share that was caught)
+  confusion matrix: legitimate kept 966, legitimate flagged 0, spam missed 28, spam caught 121
+
+Baseline (always 'not spam') accuracy: 0.866
+
+Tutor's test message: Not Spam
+Examples of spam the model missed:
+  - Ever thought about living a good life with a perfect partner? Just txt back NAME and AGE to join the
+  - Hi ya babe x u 4goten bout me?' scammers getting smart..Though this is a regular vodafone no, if you
